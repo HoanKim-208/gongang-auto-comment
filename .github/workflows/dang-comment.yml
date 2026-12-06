@@ -23,6 +23,9 @@ on:
     # B48 Reel Nova 75 đăng 12:00 06/12, comment 12:05 (thêm 05/12/2026).
     - cron: "17 5 6 12 *"   # 12:17 giờ VN 06/12 — comment B48 12:05
     - cron: "47 5 6 12 *"   # 12:47 giờ VN 06/12 — dự phòng B48
+    # B51 ảnh K87/K75 đăng 12:00 10/12, comment 12:05 (thêm 06/12/2026).
+    - cron: "17 5 10 12 *"  # 12:17 giờ VN 10/12 — comment B51 12:05
+    - cron: "47 5 10 12 *"  # 12:47 giờ VN 10/12 — dự phòng B51
   workflow_dispatch:        # bấm chạy tay: chỉ chạy 1 lượt rồi thoát
 
 permissions:
