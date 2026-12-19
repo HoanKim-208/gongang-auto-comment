@@ -29,6 +29,9 @@ on:
     # B53 Reel Hi75C FR4 đăng 12:00 09/12, comment 12:05 (thêm 06/12/2026).
     - cron: "17 5 9 12 *"   # 12:17 giờ VN 09/12 — comment B53 12:05
     - cron: "47 5 9 12 *"   # 12:47 giờ VN 09/12 — dự phòng B53
+    # N1 album quà Noel đăng 12:00 20/12, comment 12:05 (thêm 19/12/2026).
+    - cron: "17 5 20 12 *"  # 12:17 giờ VN 20/12 — comment N1 12:05
+    - cron: "47 5 20 12 *"  # 12:47 giờ VN 20/12 — dự phòng N1
   workflow_dispatch:        # bấm chạy tay: chỉ chạy 1 lượt rồi thoát
 
 permissions:
